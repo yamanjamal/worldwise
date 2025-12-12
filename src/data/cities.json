@@ -1,0 +1,64 @@
+{
+  "cities": [
+    {
+      "cityName": "Torralbilla",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2023-11-12T14:52:54.085Z",
+      "notes": "",
+      "position": {
+        "lat": "41.230291804612435",
+        "lng": "-1.34033203125"
+      },
+      "id": 2
+    },
+    {
+      "cityName": "Aramaio",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2023-11-12T14:52:58.460Z",
+      "notes": "",
+      "position": {
+        "lat": "43.05388584644685",
+        "lng": "-2.5488281250000004"
+      },
+      "id": 3
+    },
+    {
+      "cityName": "Schapen",
+      "country": "Germany",
+      "emoji": "🇩🇪",
+      "date": "2023-11-12T15:42:15.909Z",
+      "notes": "asd",
+      "position": {
+        "lat": "52.404564870962204",
+        "lng": "7.536621093750001"
+      },
+      "id": 5
+    },
+    {
+      "cityName": "Doschnitz",
+      "country": "Germany",
+      "emoji": "🇩🇪",
+      "date": "2023-11-12T15:42:39.500Z",
+      "notes": "",
+      "position": {
+        "lat": "50.61309231571274",
+        "lng": "11.228027343750002"
+      },
+      "id": 6
+    },
+    {
+      "cityName": "Rathsweiler",
+      "country": "Germany",
+      "emoji": "🇩🇪",
+      "date": "2023-11-12T20:25:35.785Z",
+      "notes": "",
+      "position": {
+        "lat": "49.59708625803593",
+        "lng": "7.448730468750001"
+      },
+      "id": 7
+    }
+  ]
+}
